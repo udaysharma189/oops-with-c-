@@ -44,4 +44,4 @@ int main() {
     Uday::displaycount();
 
     return 0;
-}// used static member
+}// used static member function and variable
