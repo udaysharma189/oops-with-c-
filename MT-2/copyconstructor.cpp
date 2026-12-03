@@ -16,5 +16,5 @@ int main(){
     A A1(10);
     A1.display();
     A A2= A1;// copy constructor
-    A2.display();
+    A2.display();//member function call
 }
