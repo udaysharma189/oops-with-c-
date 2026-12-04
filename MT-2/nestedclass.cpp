@@ -11,5 +11,5 @@ class A{
 };
 int main(){
     A::B b1;
-    b1.display();
+    b1.display();// nested class
 }
