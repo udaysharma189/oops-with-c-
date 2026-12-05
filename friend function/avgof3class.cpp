@@ -7,7 +7,7 @@ class C{
     public:
     void geta(int x);
     void show();
-    friend void avg(A,B,C);
+    friend void avg(A,B,C);// friend function define
 };
 class A{
     int b;
