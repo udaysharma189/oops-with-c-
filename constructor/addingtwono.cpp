@@ -10,7 +10,7 @@ public:
         b = y;
     }
 
-    void display() {
+    void display() {// method called
         cout << "Sum = " << a + b;
     }
 };
