@@ -2,7 +2,7 @@
 using namespace std;
 
 class Add {
-    int a, b;
+    int a, b;// variable 
 
 public:
     Add(int x, int y) {
