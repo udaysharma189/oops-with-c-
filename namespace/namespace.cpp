@@ -69,11 +69,12 @@
 // int main(){
 //     std:: cout<<vln::a;
 // }
-#include<iostream>
+#include<iostream> 
+
 namespace first {
     int x= 10;
 }
-using namespace first;
+using namespace first;//
 int main(){
     std::cout<< x;
 }
