@@ -10,7 +10,7 @@ public:
     void getdata(int, string);
     void display();
 };
-
+//
 void student::getdata(int r1, string n)
 {
     r = r1;
