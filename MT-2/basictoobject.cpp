@@ -7,7 +7,7 @@ class A{
         cout<< a<< endl;
     }
     A(int);
-    operator int() {
+    operator int() {//
         return a;
     }
 };
