@@ -3,7 +3,7 @@ using namespace std;
 class A{
     int a;
     public:
-    void display(){
+    void display(){/
         cout<< a<< endl;
     }
     A(int);
