@@ -2,7 +2,7 @@
 using namespace std;
 class A{
     int a;
-    public:
+    public://
     void display(){//
         cout<< a<< endl;
     }
